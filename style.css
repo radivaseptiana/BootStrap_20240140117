@@ -1,0 +1,34 @@
+body {
+    background: #fdf6f8;
+    color: #5a3e2b;
+}
+
+.navbar {
+    background: #ffcfd2 !important;
+}
+
+.navbar a {
+    font-weight: 500;
+}
+
+h1, h2 {
+    letter-spacing: 1px;
+}
+
+.item img {
+    height: 200px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.item img:hover {
+    transform: scale(1.05);
+}
+
+button {
+    border-radius: 20px !important;
+}
+
+section {
+    padding: 40px 0;
+}
